@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Mihrab Studio</string>
+    <string name="studio_tagline">Pure Voice, Perfected Recitation</string>
+    <string name="recording_service_channel_name">Studio Recording</string>
+    <string name="recording_service_channel_desc">Active Quran recording session notification</string>
+    <string name="recording_notification_title">Mihrab Studio Recording</string>
+    <string name="recording_notification_text">Capturing high-precision studio audio…</string>
+</resources>

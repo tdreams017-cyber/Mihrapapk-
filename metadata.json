@@ -1,0 +1,6 @@
+{
+  "name": "Mihrab Studio",
+  "description": "Professional AI Quran recording, DSP audio processing, multitrack editing, mastering, and Mushaf production studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

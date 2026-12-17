@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">مِحْرَاب</string>
+    <string name="studio_tagline">صوتٌ نقيّ، وتلاوةٌ متقنة</string>
+    <string name="recording_service_channel_name">تسجيل الاستوديو</string>
+    <string name="recording_service_channel_desc">إشعار جلسة التسجيل القرآني النشطة</string>
+    <string name="recording_notification_title">استوديو مِحْرَاب قيد التسجيل</string>
+    <string name="recording_notification_text">جاري التقاط الصوت بجودة الاستوديو…</string>
+</resources>
